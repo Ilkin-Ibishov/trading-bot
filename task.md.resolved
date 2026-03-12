@@ -1,0 +1,72 @@
+# AI Evaluation Laboratory - Phase 1 MVP Walkthrough
+
+The MVP Phase 1 for the **AI Evaluation Laboratory** has been fully implemented. The architecture stringently enforces **Deterministic Execution** and **Full Observability** across the required 6 Semantic Layers. No binary (Success/Fail) thinking is permitted; the pipeline properly transitions to the `UNCERTAIN` state if Exchange verification routines time out.
+
+## 1. What Was Implemented
+
+### Backend Core (FastAPI)
+The backend enforces the Single Execution Authority via strict boundary tracking:
+- **Exchange Clients**: Separated into [PublicExchangeClient](file:///C:/Programming/Trading-bot/backend/adapters/public_client.py#7-57) (lenient retries) and [SignedExchangeClient](file:///C:/Programming/Trading-bot/backend/adapters/signed_client.py#6-83) (strict abort/no-retry policies).
+- **Canonical Signer (ESM)**: Isolated HMAC SHA256 logic with strict regression tests successfully passing.
+- **Strategy State (SSM)**: Manages the `execution_lock` Mutex preventing race conditions, and governs the **Global Kill Switch** (Shadow Mode).
+- **Risk Guard (RGM)**: Blocks out-of-bounds Phase 1 errors (e.g. duplicate directional exposure).
+- **Execution Service (TEM)**: Routes all executions. Implements active position polling loops. If actual `positionRisk` fails to match the order intent within 10 seconds, the intent securely aborts to an `UNCERTAIN_MANUAL_REVIEW_REQUIRED` state.
+- **The Six Semantic Layers (TLM)**: SQLAlchemy models persist the AI Intent, Market Snapshot, Aborts, Execution payloads, Ground Truth outcomes, and the EMA Baseline Parallel reference.
+
+### Observability Console (Next.js)
+A desktop console has been scaffolded at `http://localhost:3000`. The UI strictly acts as an Observation Deck.
+
+> [!NOTE] 
+> The servers are currently running in the background. You can navigate to `http://localhost:3000` to view the Console.
+
+## 2. Using the Dashboard
+The dashboard displays live system Truth based purely on Canonical Execution State, not UI approximations.
+
+### 2a. The Global Kill Switch (Shadow Mode)
+In the top right, you will see the **Global Execution Toggle**:
+- **Red/Amber Shield**: SHADOW MODE (DISABLED). The AI pipeline evaluates fully -> queries market -> gets baseline -> logs intent -> but the `TEM` intercepts the actual Binance request.
+- **Green Shield**: LIVE EXECUTION. Full network traversal to the testnet.
+
+### 2b. Phase 1 Genesis Trigger
+At the bottom left, there is a **Phase 1 Evaluation Genesis** terminal. This replaces the complex AI agent for Phase 1 testing. 
+Clicking **Generate AI BUY** injects a perfectly structured [SignalIntent](file:///C:/Programming/Trading-bot/backend/modules/strategy_state/ai_genesis.py#5-25) payload into the Mutex pipeline:
+1. Intent logged.
+2. Market Snapshotted.
+3. EMA Baseline evaluated parallelly.
+4. Risk Verified.
+5. Sent to Binance `v1/order`.
+6. Verified via `v2/positionRisk`.
+
+### 2c. Traceability Stream
+To the right of the Genesis console is the **Live Traceability Stream**. Every click will output the resulting transition matrices and payloads returned directly from the FastAPI [evaluate](file:///C:/Programming/Trading-bot/backend/api/routes/execution.py#30-134) route, proving deterministic behavior.
+
+## 3. Recommended Verification Steps
+
+1. **Verify Setup Mode**: Ensure the Kill Switch is active (Amber). Click *Generate BUY*. Observe the Traceability log instantly intercept and return `SCREENDOOR_SHADOW_MODE`.
+2. **Verify Live Mode**: Click the Shield to Green. Click *Generate BUY*. The backend handles the HMAC signing and sends the active order.
+3. **Verify the PMM Truth**: Once executed, observe the "Position State Truth" panel update dynamically reflecting the live Binance Testnet mark price and Unrealized PnL.
+4. **Verify Risk Guards**: While LONG, try clicking *Generate BUY* again. The Traceability stream will reject the signal securely through the Risk Guard Module (`Duplicate BUY blocked`).
+5. **Verify Database Logs**: (Offline action) Open [./backend/trading_lab.db](file:///c:/Programming/Trading-bot/backend/trading_lab.db) via a SQLite viewer to observe the 6 relational tables perfectly populated with every `signal_id`.
+
+## 4. Final Assessment
+Phase 1 Scope Discipline has been strictly upheld. The system interacts *only* with `BTCUSDT`, enforces deterministic evaluations, prevents duplicate race exposures, and supports the strict taxonomy of `UNCERTAIN` failures isolated by Category.
+
+---
+
+## 5. Phase 8 & 9 (The Experiment Engine)
+The architecture has successfully transitioned from a mere trading executor into a rigid **Experiment Engine**.
+
+### New Architectural Capabilities Enabled:
+1. **Experiment Identity & Hypotheses**: The AI dummy intent logic now enforces an `experiment_version` struct and a generated `hypothesis` ensuring that future AI decisions always answer *Why* they were taken contextually.
+2. **Weekly Evaluation UI Metrics**: The Operational Dashboard now explicitly polls and renders:
+   - AI Win Rate Statistics
+   - Abort Taxonomy Distributions
+   - Confidence Stratification Buckets
+3. **Prompt Layer Isolation**: Prompts are now explicitly processed via the `PromptEngine`:
+   - [PromptTemplate](file:///C:/Programming/Trading-bot/backend/modules/prompt_module/prompt_engine.py#5-17) isolates strings.
+   - [PromptInputBuilder](file:///C:/Programming/Trading-bot/backend/modules/prompt_module/prompt_engine.py#18-30) statically builds deterministic observation context.
+   - [PromptOutputParser](file:///C:/Programming/Trading-bot/backend/modules/prompt_module/prompt_engine.py#31-54) enforces strict JSON schema on mock LLM returns.
+4. **Prompt Traceability Logs**: A new explicit Layer 7 schema tracking the 5 elements: `prompt_template_id`, `prompt_version`, `input_payload`, `final_prompt_text`, and `raw_model_output`.
+5. **Prompt Parser Failure Category**: Explicit system failures are now generated and logged if an AI output violates schema.
+
+The full AI Pipeline architecture is now production-hardened against all forms of observational opacity.

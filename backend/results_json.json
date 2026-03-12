@@ -1,0 +1,33 @@
+{
+  "distribution": {
+    "SELL": 35,
+    "HOLD": 30,
+    "BUY": 35
+  },
+  "divergence": 65,
+  "divergence_pct": 65.0,
+  "conf_avg": {
+    "BUY": 71.42857142857143,
+    "SELL": 72.85714285714286,
+    "HOLD": 57.166666666666664
+  },
+  "freq_top_5": {
+    "The significant 5m price drop combined with a bearish EMA crossover indicates strong downward momentum.": 1,
+    "Conflicting short-term price movements and low volume indicate uncertainty in the immediate market direction.": 1,
+    "The extremely low RSI of 18.1 suggests a potential bounce in the current uptrend.": 1,
+    "The strong 5m price increase provides a selling opportunity within the prevailing downtrend.": 1,
+    "The extremely low RSI indicates oversold conditions, suggesting a potential bounce.": 1
+  },
+  "reasons_sample": [
+    "The significant 5m price drop combined with a bearish EMA crossover indicates strong downward momentum.",
+    "Conflicting short-term price movements and low volume indicate uncertainty in the immediate market direction.",
+    "The extremely low RSI of 18.1 suggests a potential bounce in the current uptrend.",
+    "The strong 5m price increase provides a selling opportunity within the prevailing downtrend.",
+    "The extremely low RSI indicates oversold conditions, suggesting a potential bounce.",
+    "The market is in a sideways regime with flat EMAs, indicating no clear trend despite high volume.",
+    "The market is extremely overbought with an RSI of 83.8 within a downtrend.",
+    "The market is in an upward trend with significant positive short-term price changes and an extreme volume surge.",
+    "The market is in a trend_up regime with an extremely oversold RSI of 16.2.",
+    "The RSI is extremely oversold at 22.3, indicating a potential short-term bounce."
+  ]
+}

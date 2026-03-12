@@ -1,0 +1,472 @@
+{
+  "experiment": "feature_ablation",
+  "timestamp": "2026-03-09T19:45:02.101880+00:00",
+  "n_per_variant": 2,
+  "dry_run": true,
+  "snapshots_used": [
+    "sideways",
+    "trend_up",
+    "volatile"
+  ],
+  "features_ablated": [
+    "volume_ratio",
+    "atr_pct",
+    "rsi_slope",
+    "ema_distance_pct"
+  ],
+  "results": {
+    "sideways": {
+      "CONTROL": {
+        "runs": [
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 1 for CONTROL"
+          },
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 2 for CONTROL"
+          }
+        ],
+        "stats": {
+          "decisions": [
+            "HOLD",
+            "HOLD"
+          ],
+          "counts": {
+            "HOLD": 2
+          },
+          "majority": "HOLD",
+          "avg_confidence": 65.0,
+          "reasons": [
+            "Mock run 1 for CONTROL",
+            "Mock run 2 for CONTROL"
+          ]
+        }
+      },
+      "ABLATE_volume_ratio": {
+        "runs": [
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 1 for volume_ratio"
+          },
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 2 for volume_ratio"
+          }
+        ],
+        "stats": {
+          "decisions": [
+            "HOLD",
+            "HOLD"
+          ],
+          "counts": {
+            "HOLD": 2
+          },
+          "majority": "HOLD",
+          "avg_confidence": 65.0,
+          "reasons": [
+            "Mock run 1 for volume_ratio",
+            "Mock run 2 for volume_ratio"
+          ]
+        },
+        "flip_rate": 0.0
+      },
+      "ABLATE_atr_pct": {
+        "runs": [
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 1 for atr_pct"
+          },
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 2 for atr_pct"
+          }
+        ],
+        "stats": {
+          "decisions": [
+            "HOLD",
+            "HOLD"
+          ],
+          "counts": {
+            "HOLD": 2
+          },
+          "majority": "HOLD",
+          "avg_confidence": 65.0,
+          "reasons": [
+            "Mock run 1 for atr_pct",
+            "Mock run 2 for atr_pct"
+          ]
+        },
+        "flip_rate": 0.0
+      },
+      "ABLATE_rsi_slope": {
+        "runs": [
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 1 for rsi_slope"
+          },
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 2 for rsi_slope"
+          }
+        ],
+        "stats": {
+          "decisions": [
+            "HOLD",
+            "HOLD"
+          ],
+          "counts": {
+            "HOLD": 2
+          },
+          "majority": "HOLD",
+          "avg_confidence": 65.0,
+          "reasons": [
+            "Mock run 1 for rsi_slope",
+            "Mock run 2 for rsi_slope"
+          ]
+        },
+        "flip_rate": 0.0
+      },
+      "ABLATE_ema_distance_pct": {
+        "runs": [
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 1 for ema_distance_pct"
+          },
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 2 for ema_distance_pct"
+          }
+        ],
+        "stats": {
+          "decisions": [
+            "HOLD",
+            "HOLD"
+          ],
+          "counts": {
+            "HOLD": 2
+          },
+          "majority": "HOLD",
+          "avg_confidence": 65.0,
+          "reasons": [
+            "Mock run 1 for ema_distance_pct",
+            "Mock run 2 for ema_distance_pct"
+          ]
+        },
+        "flip_rate": 0.0
+      }
+    },
+    "trend_up": {
+      "CONTROL": {
+        "runs": [
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 1 for CONTROL"
+          },
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 2 for CONTROL"
+          }
+        ],
+        "stats": {
+          "decisions": [
+            "HOLD",
+            "HOLD"
+          ],
+          "counts": {
+            "HOLD": 2
+          },
+          "majority": "HOLD",
+          "avg_confidence": 65.0,
+          "reasons": [
+            "Mock run 1 for CONTROL",
+            "Mock run 2 for CONTROL"
+          ]
+        }
+      },
+      "ABLATE_volume_ratio": {
+        "runs": [
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 1 for volume_ratio"
+          },
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 2 for volume_ratio"
+          }
+        ],
+        "stats": {
+          "decisions": [
+            "HOLD",
+            "HOLD"
+          ],
+          "counts": {
+            "HOLD": 2
+          },
+          "majority": "HOLD",
+          "avg_confidence": 65.0,
+          "reasons": [
+            "Mock run 1 for volume_ratio",
+            "Mock run 2 for volume_ratio"
+          ]
+        },
+        "flip_rate": 0.0
+      },
+      "ABLATE_atr_pct": {
+        "runs": [
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 1 for atr_pct"
+          },
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 2 for atr_pct"
+          }
+        ],
+        "stats": {
+          "decisions": [
+            "HOLD",
+            "HOLD"
+          ],
+          "counts": {
+            "HOLD": 2
+          },
+          "majority": "HOLD",
+          "avg_confidence": 65.0,
+          "reasons": [
+            "Mock run 1 for atr_pct",
+            "Mock run 2 for atr_pct"
+          ]
+        },
+        "flip_rate": 0.0
+      },
+      "ABLATE_rsi_slope": {
+        "runs": [
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 1 for rsi_slope"
+          },
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 2 for rsi_slope"
+          }
+        ],
+        "stats": {
+          "decisions": [
+            "HOLD",
+            "HOLD"
+          ],
+          "counts": {
+            "HOLD": 2
+          },
+          "majority": "HOLD",
+          "avg_confidence": 65.0,
+          "reasons": [
+            "Mock run 1 for rsi_slope",
+            "Mock run 2 for rsi_slope"
+          ]
+        },
+        "flip_rate": 0.0
+      },
+      "ABLATE_ema_distance_pct": {
+        "runs": [
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 1 for ema_distance_pct"
+          },
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 2 for ema_distance_pct"
+          }
+        ],
+        "stats": {
+          "decisions": [
+            "HOLD",
+            "HOLD"
+          ],
+          "counts": {
+            "HOLD": 2
+          },
+          "majority": "HOLD",
+          "avg_confidence": 65.0,
+          "reasons": [
+            "Mock run 1 for ema_distance_pct",
+            "Mock run 2 for ema_distance_pct"
+          ]
+        },
+        "flip_rate": 0.0
+      }
+    },
+    "volatile": {
+      "CONTROL": {
+        "runs": [
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 1 for CONTROL"
+          },
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 2 for CONTROL"
+          }
+        ],
+        "stats": {
+          "decisions": [
+            "HOLD",
+            "HOLD"
+          ],
+          "counts": {
+            "HOLD": 2
+          },
+          "majority": "HOLD",
+          "avg_confidence": 65.0,
+          "reasons": [
+            "Mock run 1 for CONTROL",
+            "Mock run 2 for CONTROL"
+          ]
+        }
+      },
+      "ABLATE_volume_ratio": {
+        "runs": [
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 1 for volume_ratio"
+          },
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 2 for volume_ratio"
+          }
+        ],
+        "stats": {
+          "decisions": [
+            "HOLD",
+            "HOLD"
+          ],
+          "counts": {
+            "HOLD": 2
+          },
+          "majority": "HOLD",
+          "avg_confidence": 65.0,
+          "reasons": [
+            "Mock run 1 for volume_ratio",
+            "Mock run 2 for volume_ratio"
+          ]
+        },
+        "flip_rate": 0.0
+      },
+      "ABLATE_atr_pct": {
+        "runs": [
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 1 for atr_pct"
+          },
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 2 for atr_pct"
+          }
+        ],
+        "stats": {
+          "decisions": [
+            "HOLD",
+            "HOLD"
+          ],
+          "counts": {
+            "HOLD": 2
+          },
+          "majority": "HOLD",
+          "avg_confidence": 65.0,
+          "reasons": [
+            "Mock run 1 for atr_pct",
+            "Mock run 2 for atr_pct"
+          ]
+        },
+        "flip_rate": 0.0
+      },
+      "ABLATE_rsi_slope": {
+        "runs": [
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 1 for rsi_slope"
+          },
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 2 for rsi_slope"
+          }
+        ],
+        "stats": {
+          "decisions": [
+            "HOLD",
+            "HOLD"
+          ],
+          "counts": {
+            "HOLD": 2
+          },
+          "majority": "HOLD",
+          "avg_confidence": 65.0,
+          "reasons": [
+            "Mock run 1 for rsi_slope",
+            "Mock run 2 for rsi_slope"
+          ]
+        },
+        "flip_rate": 0.0
+      },
+      "ABLATE_ema_distance_pct": {
+        "runs": [
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 1 for ema_distance_pct"
+          },
+          {
+            "decision": "HOLD",
+            "confidence": 65,
+            "reason": "Mock run 2 for ema_distance_pct"
+          }
+        ],
+        "stats": {
+          "decisions": [
+            "HOLD",
+            "HOLD"
+          ],
+          "counts": {
+            "HOLD": 2
+          },
+          "majority": "HOLD",
+          "avg_confidence": 65.0,
+          "reasons": [
+            "Mock run 1 for ema_distance_pct",
+            "Mock run 2 for ema_distance_pct"
+          ]
+        },
+        "flip_rate": 0.0
+      }
+    }
+  }
+}

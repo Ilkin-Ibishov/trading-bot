@@ -1,0 +1,59 @@
+--- 1. CONCRETE MARKET FEATURES OUTPUT ---
+{
+  "price": 67848.4,
+  "change_1m": -0.008,
+  "change_5m": -0.066,
+  "rsi": 42.1,
+  "ema_relation": "flat",
+  "volume_state": "Low",
+  "regime": "sideways",
+  "is_warmup": false,
+  "atr_pct": 0.0609,
+  "rsi_slope": 0.74,
+  "ema_distance_pct": -0.0477,
+  "volume_ratio": 0.0
+}
+
+--- 2. EXACT PROMPT PAYLOAD ---
+You are a strict internal AI trading evaluation agent restricted to BTCUSDT.
+
+Your task is to evaluate short-term market state independently and return only one JSON object.
+
+CURRENT MARKET SNAPSHOT:
+
+Price: 67848.4
+1m Change: -0.008%
+5m Change: -0.066%
+Market Regime: sideways
+RSI: 42.1
+EMA Fast vs Slow: flat
+Volume Ratio: 0.0
+ATR %: 0.0609
+RSI Slope (3m): 0.74
+EMA Distance %: -0.0477
+
+REFERENCE ONLY:
+
+Baseline currently suggests: HOLD
+
+RULES:
+
+* Your decision must target whether price is more likely to be higher, lower, or unchanged exactly 5 minutes from now.
+* Baseline is reference only, not authority.
+* You may disagree with baseline.
+* Prefer HOLD if evidence is weak.
+* Confidence must reflect uncertainty honestly.
+* Reason must mention at least one concrete market feature.
+* Confidence must be an integer percentage like 65, 72, 80 — never decimals like 0.8
+
+REQUIRED OUTPUT:
+
+{
+"decision": "BUY" | "SELL" | "HOLD",
+"confidence": number,
+"reason": "One short sentence referencing a market feature."
+}
+
+Return JSON only.
+No markdown.
+No extra text.

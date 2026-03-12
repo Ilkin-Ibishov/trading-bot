@@ -1,0 +1,163 @@
+{
+  "totals": {
+    "total_cycles": 100,
+    "warmup_cycles": 0,
+    "live_cycles": 100
+  },
+  "decision_distribution": [
+    {
+      "side": "HOLD",
+      "count": 67
+    },
+    {
+      "side": "BUY",
+      "count": 31
+    },
+    {
+      "side": "SELL",
+      "count": 2
+    }
+  ],
+  "baseline_divergence": {
+    "joined_cycles": 67,
+    "divergent_cycles": 0,
+    "divergence_pct": 0.0,
+    "decision_pairs": [
+      {
+        "ai": "HOLD",
+        "baseline": "HOLD",
+        "count": 67
+      },
+      {
+        "ai": "BUY",
+        "baseline": "HOLD",
+        "count": 20
+      },
+      {
+        "ai": "BUY",
+        "baseline": "BUY",
+        "count": 11
+      },
+      {
+        "ai": "SELL",
+        "baseline": "HOLD",
+        "count": 2
+      }
+    ]
+  },
+  "warmup_detail": {
+    "warmup_count": 0,
+    "warmup_first": null,
+    "warmup_last": null,
+    "live_first": "2026-03-08 10:49:09.107419"
+  },
+  "regime_distribution": [
+    {
+      "market_regime": "sideways",
+      "count": 78
+    },
+    {
+      "market_regime": "volatile",
+      "count": 11
+    },
+    {
+      "market_regime": "trend_down",
+      "count": 11
+    }
+  ],
+  "avg_confidence_by_decision": [
+    {
+      "side": "HOLD",
+      "avg_confidence": 72.1,
+      "min_confidence": 55.0,
+      "max_confidence": 88.0,
+      "count": 67
+    },
+    {
+      "side": "BUY",
+      "avg_confidence": 68.9,
+      "min_confidence": 62.0,
+      "max_confidence": 80.0,
+      "count": 31
+    },
+    {
+      "side": "SELL",
+      "avg_confidence": 60.0,
+      "min_confidence": 60.0,
+      "max_confidence": 60.0,
+      "count": 2
+    }
+  ],
+  "incomplete_signals": {
+    "count": 0,
+    "signal_ids": []
+  },
+  "repeated_reason_frequency": [
+    {
+      "decision_reason": "The market is in a sideways regime with flat EMAs and low volume.",
+      "occurrences": 8
+    },
+    {
+      "decision_reason": "The market regime is sideways with flat EMAs, indicating no clear short-term trend.",
+      "occurrences": 4
+    },
+    {
+      "decision_reason": "The market regime is sideways with flat EMAs and low volume.",
+      "occurrences": 3
+    },
+    {
+      "decision_reason": "The market is in a sideways regime with low volume and flat EMAs, indicating no clear short-term direction.",
+      "occurrences": 3
+    },
+    {
+      "decision_reason": "The market regime is sideways with flat EMAs and low volume, indicating no clear short-term direction.",
+      "occurrences": 2
+    },
+    {
+      "decision_reason": "The market regime is sideways with flat EMAs and low volume, indicating a lack of directional conviction.",
+      "occurrences": 2
+    },
+    {
+      "decision_reason": "The market is in a sideways regime with flat EMAs and low volume, indicating a lack of clear direction.",
+      "occurrences": 2
+    }
+  ],
+  "latency": {
+    "cycles_with_latency": 0,
+    "avg_latency_ms": null,
+    "max_latency_ms": null,
+    "min_latency_ms": null,
+    "overrun_cycles": null,
+    "breakdown_by_outcome": []
+  },
+  "ground_truth_accuracy": [
+    {
+      "side": "BUY",
+      "evaluated": 31,
+      "correct": 4,
+      "accuracy_pct": 12.9,
+      "avg_pnl_pct": -0.119,
+      "worst_pnl_pct": -0.426,
+      "best_pnl_pct": 0.124
+    },
+    {
+      "side": "HOLD",
+      "evaluated": 67,
+      "correct": 51,
+      "accuracy_pct": 76.1,
+      "avg_pnl_pct": -0.096,
+      "worst_pnl_pct": -0.407,
+      "best_pnl_pct": 0.049
+    },
+    {
+      "side": "SELL",
+      "evaluated": 2,
+      "correct": 2,
+      "accuracy_pct": 100.0,
+      "avg_pnl_pct": -0.451,
+      "worst_pnl_pct": -0.565,
+      "best_pnl_pct": -0.337
+    }
+  ],
+  "unevaluated_live_signals": 0
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "signal_id": "459e5716-810e-4a60-a4b8-62a1111152be",
+    "ai_reason": "The market regime is sideways with flat EMAs and low volume.",
+    "live_regime": "sideways",
+    "ai_decision": "HOLD",
+    "baseline_decision": "HOLD"
+  },
+  {
+    "signal_id": "5e5009d7-a5bc-4465-b396-08d155630c47",
+    "ai_reason": "The market is in a sideways regime with flat EMA and low volume.",
+    "live_regime": "sideways",
+    "ai_decision": "HOLD",
+    "baseline_decision": "HOLD"
+  },
+  {
+    "signal_id": "36714e07-e381-4da1-a292-317815e06966",
+    "ai_reason": "The market is in a sideways regime with flat EMAs and low volume, indicating no clear trend.",
+    "live_regime": "sideways",
+    "ai_decision": "HOLD",
+    "baseline_decision": "HOLD"
+  },
+  {
+    "signal_id": "226033de-d460-4270-8441-72413c9bd575",
+    "ai_reason": "The market regime is sideways with flat EMA signals.",
+    "live_regime": "sideways",
+    "ai_decision": "HOLD",
+    "baseline_decision": "HOLD"
+  },
+  {
+    "signal_id": "39b16f85-7654-447a-afc8-c87a76236031",
+    "ai_reason": "The market regime is sideways with flat EMAs, indicating a lack of clear short-term direction.",
+    "live_regime": "sideways",
+    "ai_decision": "HOLD",
+    "baseline_decision": "HOLD"
+  },
+  {
+    "signal_id": "667e272f-52c6-497a-8461-a86d27f982df",
+    "ai_reason": "The market is explicitly sideways with low volume and flat EMAs.",
+    "live_regime": "sideways",
+    "ai_decision": "HOLD",
+    "baseline_decision": "HOLD"
+  },
+  {
+    "signal_id": "57543bba-c0f6-4ea7-a1d0-1a22173d954e",
+    "ai_reason": "The market regime is explicitly sideways with flat EMAs and low volume.",
+    "live_regime": "sideways",
+    "ai_decision": "HOLD",
+    "baseline_decision": "HOLD"
+  },
+  {
+    "signal_id": "081c1d6a-83ff-4240-aa4f-53053f85b234",
+    "ai_reason": "The market regime is sideways with flat EMAs and low volume.",
+    "live_regime": "sideways",
+    "ai_decision": "HOLD",
+    "baseline_decision": "HOLD"
+  },
+  {
+    "signal_id": "3924dfdb-0346-4de2-a8cf-2f8cbda7ddde",
+    "ai_reason": "The market is explicitly in a sideways regime with flat EMAs and low volume.",
+    "live_regime": "sideways",
+    "ai_decision": "HOLD",
+    "baseline_decision": "HOLD"
+  },
+  {
+    "signal_id": "b517bcd3-e7c0-469c-ba93-ba9aeacf66b0",
+    "ai_reason": "The market regime is sideways with flat EMAs and low volume, indicating no clear directional bias.",
+    "live_regime": "sideways",
+    "ai_decision": "HOLD",
+    "baseline_decision": "HOLD"
+  },
+  {
+    "signal_id": "e5cbf37e-c67f-4de2-bcc7-77e943fed2c8",
+    "ai_reason": "The market is in a sideways regime with flat EMAs and low volume.",
+    "live_regime": "sideways",
+    "ai_decision": "HOLD",
+    "baseline_decision": "HOLD"
+  },
+  {
+    "signal_id": "fec8e9ae-bce3-4ae0-9154-9493b225233f",
+    "ai_reason": "The market is in a sideways regime with flat EMAs and low volume, indicating a lack of clear directional momentum.",
+    "live_regime": "sideways",
+    "ai_decision": "HOLD",
+    "baseline_decision": "HOLD"
+  },
+  {
+    "signal_id": "ec8922a5-3aae-4059-9ef3-9c4357c51eeb",
+    "ai_reason": "The market regime is sideways with flat EMAs and low volume, indicating no clear direction.",
+    "live_regime": "sideways",
+    "ai_decision": "HOLD",
+    "baseline_decision": "HOLD"
+  },
+  {
+    "signal_id": "04da71fd-a9f8-4a4a-838d-5b242eca8ddd",
+    "ai_reason": "The market is in a sideways regime with flat EMAs and low volume, indicating a lack of clear trend.",
+    "live_regime": "sideways",
+    "ai_decision": "HOLD",
+    "baseline_decision": "HOLD"
+  },
+  {
+    "signal_id": "a883a5d4-8dcc-4afb-93dd-0787174250ed",
+    "ai_reason": "The market regime is sideways with low volume, indicating a lack of clear directional conviction.",
+    "live_regime": "sideways",
+    "ai_decision": "HOLD",
+    "baseline_decision": "HOLD"
+  },
+  {
+    "signal_id": "6b1a961d-e0a2-4b89-9bac-5a2edb9e1b19",
+    "ai_reason": "The market is in a sideways regime with flat EMAs and low volume.",
+    "live_regime": "sideways",
+    "ai_decision": "HOLD",
+    "baseline_decision": "HOLD"
+  },
+  {
+    "signal_id": "d8be573a-d2e3-4bf3-bad1-1de1b8ee6726",
+    "ai_reason": "The market is in a sideways regime with flat EMAs and low volume, indicating no clear trend.",
+    "live_regime": "sideways",
+    "ai_decision": "HOLD",
+    "baseline_decision": "HOLD"
+  },
+  {
+    "signal_id": "9463a2fd-f131-4fb9-9c9d-57ecfa4ea3a2",
+    "ai_reason": "The market is in a sideways regime with flat EMAs and low volume.",
+    "live_regime": "sideways",
+    "ai_decision": "HOLD",
+    "baseline_decision": "HOLD"
+  },
+  {
+    "signal_id": "b1101a69-dadd-4684-8684-daae30bc11d0",
+    "ai_reason": "The significant 5m price drop combined with a bearish EMA crossover indicates strong downward momentum.",
+    "live_regime": "trend_up",
+    "ai_decision": "SELL",
+    "baseline_decision": "SELL"
+  },
+  {
+    "signal_id": "e41ed557-a4ff-44f2-8327-16a416a6325c",
+    "ai_reason": "Conflicting short-term price movements and low volume indicate uncertainty in the immediate market direction.",
+    "live_regime": "trend_up",
+    "ai_decision": "HOLD",
+    "baseline_decision": "SELL"
+  }
+]

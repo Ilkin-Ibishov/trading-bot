@@ -1,0 +1,180 @@
+{
+  "totals": {
+    "total_cycles": 100,
+    "warmup_cycles": 0,
+    "live_cycles": 100
+  },
+  "decision_distribution": [
+    {
+      "side": "HOLD",
+      "count": 68
+    },
+    {
+      "side": "BUY",
+      "count": 24
+    },
+    {
+      "side": "SELL",
+      "count": 8
+    }
+  ],
+  "baseline_divergence": {
+    "joined_cycles": 68,
+    "divergent_cycles": 0,
+    "divergence_pct": 0.0,
+    "decision_pairs": [
+      {
+        "ai": "HOLD",
+        "baseline": "HOLD",
+        "count": 68
+      },
+      {
+        "ai": "BUY",
+        "baseline": "HOLD",
+        "count": 24
+      },
+      {
+        "ai": "SELL",
+        "baseline": "HOLD",
+        "count": 8
+      }
+    ]
+  },
+  "warmup_detail": {
+    "warmup_count": 0,
+    "warmup_first": null,
+    "warmup_last": null,
+    "live_first": "2026-03-09 04:05:12.003448"
+  },
+  "regime_distribution": [
+    {
+      "market_regime": "sideways",
+      "count": 98
+    },
+    {
+      "market_regime": "volatile",
+      "count": 2
+    }
+  ],
+  "avg_confidence_by_decision": [
+    {
+      "side": "HOLD",
+      "avg_confidence": 68.9,
+      "min_confidence": 60.0,
+      "max_confidence": 80.0,
+      "count": 68
+    },
+    {
+      "side": "BUY",
+      "avg_confidence": 66.8,
+      "min_confidence": 65.0,
+      "max_confidence": 75.0,
+      "count": 24
+    },
+    {
+      "side": "SELL",
+      "avg_confidence": 62.1,
+      "min_confidence": 55.0,
+      "max_confidence": 65.0,
+      "count": 8
+    }
+  ],
+  "incomplete_signals": {
+    "count": 0,
+    "signal_ids": []
+  },
+  "repeated_reason_frequency": [
+    {
+      "decision_reason": "The market is in a sideways regime with low volume, suggesting limited directional movement.",
+      "occurrences": 6
+    },
+    {
+      "decision_reason": "The market is in a sideways regime with low volume and low ATR, suggesting limited directional movement.",
+      "occurrences": 5
+    },
+    {
+      "decision_reason": "The market is in a sideways regime with low volume.",
+      "occurrences": 2
+    },
+    {
+      "decision_reason": "The market is in a sideways regime with low volume, indicating a lack of strong directional conviction.",
+      "occurrences": 2
+    },
+    {
+      "decision_reason": "The market is in a sideways regime with low volume and low volatility.",
+      "occurrences": 2
+    },
+    {
+      "decision_reason": "The market is in a sideways regime with low volume and low volatility, suggesting no strong directional conviction.",
+      "occurrences": 2
+    },
+    {
+      "decision_reason": "The market is in a sideways regime with low volume and low volatility, suggesting limited directional movement.",
+      "occurrences": 2
+    },
+    {
+      "decision_reason": "The market is in a sideways regime with low volume and declining RSI momentum.",
+      "occurrences": 2
+    },
+    {
+      "decision_reason": "Strong positive RSI slope indicates upward momentum.",
+      "occurrences": 2
+    },
+    {
+      "decision_reason": "Strong positive RSI slope indicates increasing upward momentum.",
+      "occurrences": 2
+    },
+    {
+      "decision_reason": "Market is in a sideways regime with low volume.",
+      "occurrences": 2
+    }
+  ],
+  "latency": {
+    "cycles_with_latency": 0,
+    "avg_latency_ms": null,
+    "max_latency_ms": null,
+    "min_latency_ms": null,
+    "overrun_cycles": null,
+    "breakdown_by_outcome": []
+  },
+  "ground_truth_accuracy": [
+    {
+      "side": "BUY",
+      "evaluated": 13,
+      "correct": 11,
+      "accuracy_pct": 84.6,
+      "avg_pnl_pct": 0.215,
+      "worst_pnl_pct": -0.03,
+      "best_pnl_pct": 0.395
+    },
+    {
+      "side": "HOLD",
+      "evaluated": 65,
+      "correct": 40,
+      "accuracy_pct": 61.5,
+      "avg_pnl_pct": 0.037,
+      "worst_pnl_pct": -0.111,
+      "best_pnl_pct": 0.255
+    },
+    {
+      "side": "SELL",
+      "evaluated": 8,
+      "correct": 2,
+      "accuracy_pct": 25.0,
+      "avg_pnl_pct": 0.164,
+      "worst_pnl_pct": -0.021,
+      "best_pnl_pct": 0.244
+    }
+  ],
+  "unevaluated_live_signals": 14,
+  "wrong_buy_reasons": [
+    {
+      "reason": "The strong positive RSI slope suggests building bullish momentum despite the sideways market regime.",
+      "pnl": -0.0296
+    },
+    {
+      "reason": "The strong positive RSI slope indicates short-term upward momentum despite the sideways market regime.",
+      "pnl": -0.0122
+    }
+  ]
+}
